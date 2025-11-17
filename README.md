@@ -1,4 +1,4 @@
-# 🩺 **Medical Report Tracker – AI-Powered PDF Extraction & Health Dashboard**
+# 📌 **Medical Report Tracker – AI-Powered PDF Extraction & Health Dashboard**
 
 **An end-to-end automated system that extracts medical test results from PDF reports, cleans and standardizes the data, and visualizes health trends in an interactive dashboard.**
 Built using **Google Apps Script, Gemini API, and Google Sheets**.
@@ -167,8 +167,6 @@ Visualizes:
 * Automatic email/WhatsApp alerts for abnormal values
 * OCR support for scanned reports
 * Web dashboard (Next.js/Flask)
-* Multi-user support
-* Google Fit / Fitbit / Apple Health integration
 
 ---
 
@@ -200,3 +198,11 @@ This project uses:
 
 ---
 
+## 👋 Contact
+
+**Author**: Rudrajit Bhattacharyya  
+**Email**: rudrajitb24@gmail.com  
+**LinkedIn**: [linkedin.com/in/rudrajitb24](https://www.linkedin.com/in/rudrajitb24)  
+**GitHub**: [github.com/Rudrajit12](https://github.com/Rudrajit12)
+
+---
